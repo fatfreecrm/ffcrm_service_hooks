@@ -133,7 +133,7 @@ GEM
       activerecord (>= 6.1, < 7.2)
     acts_as_list (1.1.0)
       activerecord (>= 4.2)
-    addressable (2.9.1)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     base64 (0.3.0)
     bcrypt (3.1.22)
@@ -229,7 +229,7 @@ GEM
       addressable
       css_parser (>= 1.12.0)
       htmlentities (>= 4.0.0)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     racc (1.8.1)
     rack (2.2.26)
     rack-test (2.2.0)
