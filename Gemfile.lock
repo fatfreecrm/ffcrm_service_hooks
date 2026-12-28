@@ -7,7 +7,7 @@ GIT
 
 GIT
   remote: https://github.com/fatfreecrm/fat_free_crm.git
-  revision: 6ac8d4fca7362a941afa23a125a08f30ca9c8874
+  revision: 351f7935b49a330132e23959b4f37ff9627ae6c0
   branch: master
   specs:
     fat_free_crm (0.28.0)
@@ -165,10 +165,10 @@ GEM
     connection_pool (3.0.3)
     countries (8.1.0)
       unaccent (~> 0.3)
-    country_select (11.0.0)
-      countries (> 6.0, < 9.0)
+    country_select (12.0.0)
+      countries (~> 8.0)
     crass (1.0.10)
-    css_parser (3.6.0)
+    css_parser (3.9.0)
       addressable
       base64
       ssrf_filter (~> 1.5)
@@ -184,7 +184,7 @@ GEM
     devise-security (0.18.0)
       devise (>= 4.3.0)
     diff-lcs (1.5.1)
-    drb (2.3.0)
+    drb (2.3.2)
     dynamic_form (1.2.0)
     email_reply_parser_ffcrm (0.5.0)
     erb (6.1.0)
@@ -248,8 +248,8 @@ GEM
       timeout
     net-smtp (0.5.2)
       net-protocol
-    nio4r (2.7.5)
-    nokogiri (1.19.7-x86_64-linux-gnu)
+    nio4r (2.8.1)
+    nokogiri (1.20.0-x86_64-linux-gnu)
       racc (~> 1.4)
     orm_adapter (0.5.0)
     paper_trail (16.0.0)
@@ -258,7 +258,7 @@ GEM
     pg (1.7.1-x86_64-linux)
     pp (0.6.4)
       prettyprint
-    premailer (1.35.0)
+    premailer (1.37.0)
       addressable
       css_parser (>= 3.1.0)
     prettyprint (0.2.1)
@@ -330,11 +330,11 @@ GEM
     rb-fsevent (0.11.2)
     rb-inotify (0.11.1)
       ffi (~> 1.0)
-    rbs (4.3.0)
+    rbs (4.4.0)
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.1.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
@@ -401,7 +401,7 @@ GEM
       websocket-extensions (>= 0.2.0)
     websocket-extensions (0.3.0)
     will_paginate (4.0.1)
-    zeitwerk (2.8.3)
+    zeitwerk (2.8.4)
 
 PLATFORMS
   x86_64-linux
